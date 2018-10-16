@@ -1,4 +1,3 @@
-![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-installation?pixel) 
 ## Prerequisites
 
 You will need ROS (indigo or later).
